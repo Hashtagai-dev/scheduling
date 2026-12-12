@@ -1,0 +1,25 @@
+{
+  "name": "scheduling",
+  "version": "1.0.0",
+  "kind": "project",
+  "entry": "README.md",
+  "description": "Booking and scheduling app like Calendly or Cal.com: event types, weekly availability with date overrides, time-zone-safe slots, no double booking, Google/Outlook calendar sync, reminders, reschedule and cancel links, team round-robin. Spec-driven, with skeleton and questionnaire",
+  "image": "assets/icon.png",
+  "layers": [
+    "backend",
+    "frontend",
+    "api",
+    "data",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "Angular or Next.js",
+    "NestJS",
+    "PostgreSQL",
+    "Google/Microsoft Calendar APIs"
+  ],
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)",
+  "reference": "Patterns studied in calcom/cal.com, Calendly's public API and docs, easyappointments, the IANA time zone rules, RFC 5545 (iCalendar), and the Google Calendar and Microsoft Graph free/busy APIs (no code copied)"
+}
